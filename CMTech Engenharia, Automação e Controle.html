@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CMTech Engenharia, Automação e Controle</title>
+<meta name="claude:search" content="Site institucional da CMTech Engenharia Automação e Controle, empresa de automação industrial de Santa Bárbara d’Oeste (SP). Apresenta a empresa, o portfólio de serviços (PLC, IHM, retrofit, painéis, NR-10 e NR-12), redes sociais e formulário de contato. Visual de projeto técnico em azul-marinho e cobre.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f6fa;--surf:#fff;--ink:#0f1f33;--mute:#4c6178;--line:#cfdbe8;--acc:#c2590a;--acc2:#2a6aa0;--hero:#0f1f33;--heroink:#eef4fa;--grid:rgba(255,255,255,.06);--heroacc:#f58a2a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1827;--surf:#13253a;--ink:#e8f0f8;--mute:#9bb2c8;--line:#26405c;--acc:#f58a2a;--acc2:#6aa6d8;--hero:#08121f}}
+:root[data-theme="dark"]{--bg:#0c1827;--surf:#13253a;--ink:#e8f0f8;--mute:#9bb2c8;--line:#26405c;--acc:#f58a2a;--acc2:#6aa6d8;--hero:#08121f}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hero);color:var(--heroink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font:700 22px "Barlow Condensed",sans-serif;text-decoration:none;letter-spacing:.02em}
+.brand{color:var(--heroacc)}.brand b{color:#7fb2dc}
+nav{display:flex;gap:18px;overflow-x:auto}
+nav a{text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap;padding:6px 2px;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--heroacc)}
+.hero{background:var(--hero);color:var(--heroink);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(135deg,var(--hero) 35%,#2a5f8f 100%);background-size:32px 32px,32px 32px,auto;padding:72px 0 64px}
+.hero h1{font-size:clamp(40px,8vw,84px);font-weight:700;max-width:14ch}
+.hero p{max-width:56ch;font-size:19px;color:#c3cddb;margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;font-weight:600;text-decoration:none;border:2px solid var(--heroacc);border-radius:3px;background:var(--heroacc);color:#14202e;cursor:pointer;font-family:inherit;font-size:16px}
+.btn.ghost{background:transparent;color:var(--heroink)}
+.specs{margin-top:44px;display:flex;flex-wrap:wrap;gap:0;border:1px solid rgba(255,255,255,.18);border-radius:3px}
+.specs div{flex:1 1 200px;padding:14px 18px;border-right:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18);margin:0 -1px -1px 0}
+.specs strong{display:block;font:700 26px "Barlow Condensed",sans-serif;color:var(--heroacc)}
+.specs span{font-size:14px;color:#c3cddb}
+section{padding:72px 0}
+section h2{font-size:clamp(32px,5vw,48px);font-weight:700;margin-bottom:12px}
+.lead{max-width:62ch;color:var(--mute)}
+.about{display:grid;gap:36px;grid-template-columns:1.2fr 1fr;margin-top:28px}
+.about p{margin:0 0 14px;max-width:62ch}
+.box{background:var(--surf);border:1px solid var(--line);border-left:4px solid var(--acc);padding:22px;border-radius:3px}
+.box h3{font-size:24px;margin-bottom:10px}
+.box ul{margin:0;padding-left:18px;color:var(--mute)}
+.box li{margin:5px 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 22px}
+.filters button{font:500 15px Barlow,sans-serif;padding:8px 16px;border:1px solid var(--line);background:var(--surf);color:var(--ink);border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--acc2);border-color:var(--acc2);color:#fff}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{background:var(--surf);border:1px solid var(--line);padding:22px;border-radius:3px;border-top:3px solid var(--acc2)}
+.card[data-c="retrofit"]{border-top-color:var(--acc)}
+.card[data-c="maquinas"]{border-top-color:#4f9a6a}
+.card[data-c="seguranca"]{border-top-color:#b5473f}
+.card h3{font-size:24px;margin-bottom:8px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.card[hidden]{display:none}
+.alt{background:var(--surf);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.social{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin-top:26px}
+.soc{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);background:var(--bg);text-decoration:none;border-radius:3px}
+.soc:hover{border-color:var(--acc2)}
+.soc svg{width:30px;height:30px;flex:none;fill:var(--acc2)}
+.soc strong{display:block;font-size:17px}
+.soc small{color:var(--mute);font-size:14px}
+.soc.off{opacity:.6}
+.contact{display:grid;gap:36px;grid-template-columns:1fr 1.1fr;margin-top:28px}
+dl{margin:0}dt{font-weight:600;margin-top:16px}dd{margin:2px 0 0;color:var(--mute)}
+dd a{color:var(--acc2)}
+label{display:block;font-weight:500;margin:0 0 14px}
+input,textarea{width:100%;margin-top:5px;padding:11px 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:3px}
+textarea{min-height:120px;resize:vertical}
+.msg{font-size:14px;color:var(--mute);margin:10px 0 0}
+footer{background:var(--hero);color:#c3cddb;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.about,.contact{grid-template-columns:1fr}section{padding:52px 0}.hero{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#inicio">CM<b>TECH</b></a>
+  <nav aria-label="Principal">
+   <a href="#sobre">Sobre</a><a href="#portfolio">Portfólio</a><a href="#redes">Redes sociais</a><a href="#contato">Contato</a>
+  </nav>
+ </div>
+</header>
+
+<main id="inicio">
+<div class="hero">
+ <div class="wrap">
+  <h1>Automação que mantém a máquina rodando.</h1>
+  <p>Engenharia de controle, retrofit e segurança industrial para fábricas de nonwovens, papel, EVA e máquinas gráficas. Atendimento regional e nacional a partir de Santa Bárbara d’Oeste (SP).</p>
+  <div class="btns">
+   <a class="btn" href="#contato">Pedir proposta</a>
+   <a class="btn ghost" href="#portfolio">Ver portfólio</a>
+  </div>
+  <div class="specs">
+   <div><strong>+25 anos</strong><span>de experiência industrial</span></div>
+   <div><strong>Siemens · WEG</strong><span>Schneider, ABB e Lenze</span></div>
+   <div><strong>NR-10 e NR-12</strong><span>laudos e adequação</span></div>
+   <div><strong>Seg. a sáb.</strong><span>atendimento 24 h (consulte)</span></div>
+  </div>
+ </div>
+</div>
+
+<section id="sobre">
+ <div class="wrap">
+  <h2>Sobre a empresa</h2>
+  <p class="lead">A CMTech Engenharia Automação e Controle é uma empresa de engenharia focada na indústria, com sólida experiência em Nonwovens (não tecidos), Papel, Agulhados, EVA e Máquinas Gráficas.</p>
+  <div class="about">
+   <div>
+    <p>Nossa missão é transformar ideias em realidade: desenvolver engenharia de precisão em automação e controle para aumentar a produtividade e a competitividade dos nossos clientes, com inovação e confiabilidade.</p>
+    <p>Somos uma equipe que gosta de construir soluções duradouras. Cuidamos do ciclo completo: programação, modernização de equipamentos, manutenção, painéis elétricos e segurança de máquinas.</p>
+   </div>
+   <div class="box">
+    <h3>Dados da empresa</h3>
+    <ul>
+     <li>CMTech Engenharia Automação e Controle</li>
+     <li>CNPJ 61.178.428/0001-13</li>
+     
+     <li>Santa Bárbara d’Oeste/SP</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="portfolio" class="alt">
+ <div class="wrap">
+  <h2>Portfólio</h2>
+  <p class="lead">Serviços e especialidades técnicas, com exemplos de equipamentos e plataformas em que já atuamos.</p>
+  <div class="filters" role="group" aria-label="Filtrar portfólio">
+   <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+   <button type="button" data-f="software" aria-pressed="false">Software e controle</button>
+   <button type="button" data-f="retrofit" aria-pressed="false">Retrofit e manutenção</button>
+   <button type="button" data-f="maquinas" aria-pressed="false">Máquinas</button>
+   <button type="button" data-f="seguranca" aria-pressed="false">Elétrica e segurança</button>
+  </div>
+  <div class="grid" id="cards">
+   <article class="card" data-c="software"><h3>Programação de PLC/CLP</h3><p>Desenvolvimento, migração, otimização e diagnóstico de lógicas de controle em Siemens S7-300/400 e S7-1200/1500 (TIA Portal).</p></article>
+   <article class="card" data-c="software"><h3>IHM e supervisórios</h3><p>Telas Siemens SIMATIC HMI Basic e Comfort Panels, TIA Portal e WinCC Flexible. Também painéis OP, TP, MP e IHM Samkoon.</p></article>
+   <article class="card" data-c="software"><h3>Controle de movimento</h3><p>Controle indireto por torque e malhas fechadas de tensão em enroladores e desbobinadores.</p></article>
+   <article class="card" data-c="retrofit"><h3>Retrofit de inversores</h3><p>Troca de inversores e chaves de partida por tecnologia atual, como a migração de Lenze para WEG CFW500, sem paradas longas de engenharia.</p></article>
+   <article class="card" data-c="retrofit"><h3>Retrofit de IHMs e redes</h3><p>Substituição de painéis de operação antigos e readequação de redes de campo, incluindo equipamentos em rede CAN.</p></article>
+   <article class="card" data-c="retrofit"><h3>Manutenção preventiva e corretiva</h3><p>Diagnóstico, parametrização e análise de circuitos em Siemens (SINAMICS, Masterdrives, Micromaster), WEG (CFW11, CFW500, CFW700, soft-starters), Schneider Altivar e ABB ACS.</p></article>
+   <article class="card" data-c="maquinas"><h3>Acionamento e tracionamento</h3><p>Suporte e reengenharia de Zenith, Stacker, Diamant e enroladores com controle dinâmico.</p></article>
+   <article class="card" data-c="maquinas"><h3>Embalagem e termoencolhimento</h3><p>Termoencolhedoras Hugo Beck, fornos industriais e túneis de encolhimento, como o Smipack T452.</p></article>
+   <article class="card" data-c="maquinas"><h3>Hidráulica e corte</h3><p>Guilhotinas com posicionamento linear e esquadro eletrônico (ex.: Guarani) e prensas hidráulicas, inclusive sistemas de tratamento de água.</p></article>
+   <article class="card" data-c="seguranca"><h3>Painéis elétricos</h3><p>Projeto, montagem e reforma de painéis de comando e potência: dimensionamento, layout e troca de fiação e contatores por sistemas modulares.</p></article>
+   <article class="card" data-c="seguranca"><h3>NR-10 e NR-12</h3><p>Levantamento de riscos, relés de segurança WEG CP-D, bimanuais, emergências redundantes e laudos de conformidade.</p></article>
+   <article class="card" data-c="seguranca"><h3>Infraestrutura de campo</h3><p>Eletrocalhas, perfilados e conduítes, cabos blindados de sinal e reestruturação de chicotes em máquinas especiais.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="redes">
+ <div class="wrap">
+  <h2>Redes sociais</h2>
+  <p class="lead">Fale com a gente pelos canais abaixo. O WhatsApp é o caminho mais rápido para urgências.</p>
+  <div class="social">
+   <a class="soc" href="https://wa.me/5519992630231" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.900-1.300A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.1 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.700 11.900 11.900 0 0 0 4.600 4c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.5-.3Z"/></svg>
+    <span><strong>WhatsApp</strong><small>(19) 99263-0231</small></span></a>
+   <a class="soc" href="mailto:andre.ahfs10@gmail.com">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.400L4.400 7 4 8.200l8 5.600 8-5.600L19.600 7 12 12.400Z"/></svg>
+    <span><strong>E-mail</strong><small>andre.ahfs10@gmail.com</small></span></a>
+   <a class="soc" href="https://www.instagram.com/cmtechengenharia/" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9Zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5Z"/></svg>
+    <span><strong>Instagram</strong><small>@cmtechengenharia</small></span></a>
+   
+  </div>
+ </div>
+</section>
+
+<section id="contato" class="alt">
+ <div class="wrap">
+  <h2>Contato</h2>
+  <p class="lead">Para propostas, escopos de projetos de automação, visitas técnicas ou parcerias comerciais.</p>
+  <div class="contact">
+   <dl>
+    <dt>Telefone e WhatsApp</dt>
+    <dd><a href="tel:+5519992630231"><strong>(19) 99263-0231</strong></a><br><a href="tel:+5519989867286">(19) 98986-7286</a><br><a href="tel:+5519997614034">(19) 99761-4034</a></dd>
+    <dt>Engenharia</dt>
+    <dd><a href="mailto:andre.ahfs10@gmail.com"><strong>andre.ahfs10@gmail.com</strong></a><br><a href="mailto:edieng.ec@gmail.com">edieng.ec@gmail.com</a></dd>
+    <dt>Financeiro</dt>
+    <dd><a href="mailto:thamirescarolinemendes@gmail.com">thamirescarolinemendes@gmail.com</a></dd>
+    <dt>Localização</dt>
+    <dd>Santa Bárbara d’Oeste/SP, com atendimento regional e nacional</dd>
+    <dt>Horário</dt>
+    <dd>Segunda a sábado, 24 h por dia (consulte disponibilidade)</dd>
+   </dl>
+   <div class="box">
+    <label for="n">Seu nome<input id="n" autocomplete="name"></label>
+    <label for="e">Empresa<input id="e" autocomplete="organization"></label>
+    <label for="m">Como podemos ajudar?<textarea id="m"></textarea></label>
+    <button class="btn" type="button" id="send">Enviar pelo WhatsApp</button>
+    <p class="msg" id="msg">A mensagem abre no WhatsApp já preenchida para você revisar e enviar.</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 CMTech Engenharia Automação e Controle</span>
+  <span>CNPJ 61.178.428/0001-13</span>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var btns=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('#cards .card');
+ btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  cards.forEach(function(c){c.hidden=!(b.dataset.f==='todos'||c.dataset.c===b.dataset.f)});
+ })});
+ document.getElementById('send').addEventListener('click',function(){
+  var n=document.getElementById('n').value.trim(),e=document.getElementById('e').value.trim(),m=document.getElementById('m').value.trim();
+  if(!m){document.getElementById('msg').textContent='Escreva uma mensagem antes de enviar.';document.getElementById('m').focus();return}
+  var t='Olá, CMTech! Meu nome é '+(n||'(não informado)')+(e?', da empresa '+e:'')+'. '+m;
+  window.open('https://wa.me/5519992630231?text='+encodeURIComponent(t),'_blank','noopener');
+ });
+})();
+</script>
+</body>
+</html>
